@@ -5,7 +5,7 @@
 ## Thành viên và phần việc
 | Thành viên | Mã số | Phần việc |
 |---|---|---|
-| Đào Như Ngọc | 745102072 | TV1: tách quả khỏi nền (ước lượng nền trong Lab, ngưỡng Otsu, GrabCut). File: `core_tv1.py` |
+| Đào Như Ngọc | 745102072 | TV1: tách quả khỏi nền (ước lượng nền trong Lab, ngưỡng Otsu, mask sơ bộ (phép biến đổi hình thái, giảm nhiễu), bao lồi (conveHull, đo độ đặc và lấp lỗ rỗng của quả), GrabCut,). File: `core_tv1.py` |
 | Nguyễn Hà My | 745102065 | TV2: phát hiện vùng màu bất thường (lọc nhiễu, ΔE, K-means, hysteresis, hình thái học). Thư mục: `fruitvision/` |
 | Nguyễn Thị Như Quỳnh | 745102090 | TV3: kết luận tươi/hỏng bằng mô hình học từ nhãn, ghép các phần, giao diện web, đánh giá. File: `core.py`, `dac_trung.py`, `mo_hinh.py`, `app.py`, `chay_hang_loat.py`, `cham_diem.py` |
 
